@@ -1,4 +1,4 @@
-# Team agent skills
+# Agent skills
 
 ## Walk Me Through
 
@@ -6,7 +6,7 @@ Review a pull request or explore a design one step at a time. The guide maps the
 
 ### Install
 
-You need access to this private repository, Git and Node.js with `npx`. Sign in with an account that can clone this repo over HTTPS. Run the command and choose your coding agents when prompted.
+Install Git and Node.js with `npx`, then run the command below and choose your coding agents when prompted. No GitHub account is required to install the skill. Reviewing a private PR still requires access to that project.
 
 ```sh
 npx skills add UpdatingSG/agent-skills --skill walk-me-through -g
@@ -30,3 +30,7 @@ npx skills update walk-me-through -g
 ```
 
 The [walkthrough](skills/walk-me-through/SKILL.md) works independently. Related skills from [mattpocock/skills](https://github.com/mattpocock/skills) are optional.
+
+## License
+
+[MIT](LICENSE)
